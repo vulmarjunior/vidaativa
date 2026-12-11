@@ -30,9 +30,9 @@ database:
   state: development
   provider: postgresql
   project_alias: vidaativa
-  account_alias: null
+  account_alias: ibopvh-gmail
   environment: development
-  verified_at: "2026-10-23"
+  verified_at: "2026-12-11"
 
 memory:
   enabled: false
